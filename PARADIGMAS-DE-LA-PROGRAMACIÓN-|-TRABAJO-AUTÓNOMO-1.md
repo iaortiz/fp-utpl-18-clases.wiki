@@ -1,7 +1,7 @@
 ## TRABAJO AUTÓNOMO 1
 **COMPONENTE:** Fundamentos de la Programación.
 
-**INTEGRANTES:** Israel Ortiz
+**NOMBRE:** Israel Ortiz Agila.
 
 **FECHA:** 12 de Abril del 2018
 
